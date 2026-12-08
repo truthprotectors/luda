@@ -72,4 +72,11 @@ python -m pytest -q tests      # Metal tests run on macOS, are skipped elsewhere
 
 ## License
 
-Apache-2.0. Built with help from several AI coding agents (Claude, Codex, Kimi, DeepSeek).
+LUDA and Barricuda are licensed under the **GNU Affero General Public License v3.0** (AGPL-3.0, see `LICENSE`).
+You may use, modify and distribute them; if you distribute a modified version or run one as a network service, you
+must publish your changes under the AGPL-3.0.
+
+**Commercial license:** to use LUDA or Barricuda in closed-source products or services without the AGPL obligations,
+contact the truthprotectors organization (open a GitHub issue titled "Commercial license").
+
+Built with help from several AI coding agents (Claude, Codex, Kimi, DeepSeek).

@@ -3,6 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = "AGPL-3.0-only"
 name = "luda"
 version = "0.1.0"
 description = "LUDA: CUDA-style compute and multi-Mac training for Apple Silicon (Metal), MLX inside"
