@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "luda"
+version = "0.1.0"
+description = "LUDA: CUDA-style compute and multi-Mac training for Apple Silicon (Metal), MLX inside"
+requires-python = ">=3.10"
+dependencies = ["mlx>=0.30", "mlx-lm>=0.30", "numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+luda = "luda.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["luda*"]

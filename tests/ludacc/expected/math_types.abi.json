@@ -1,0 +1,76 @@
+{
+  "abi_version": 1,
+  "compiler": "ludacc",
+  "compiler_version": "0.0.1",
+  "kernels": [
+    {
+      "builtins": [
+        {
+          "cuda": "threadIdx",
+          "metal": "thread_position_in_threadgroup"
+        }
+      ],
+      "dynamic_shared_alignment": null,
+      "entry": "math_types",
+      "pointers": [
+        {
+          "access": "read",
+          "alignment": 2,
+          "argument_index": 0,
+          "buffer": 0,
+          "name": "h",
+          "type": "half"
+        },
+        {
+          "access": "read_write",
+          "alignment": 16,
+          "argument_index": 1,
+          "buffer": 1,
+          "name": "out",
+          "type": "float4"
+        }
+      ],
+      "required_simd_width": null,
+      "scalar_buffer": {
+        "alignment": 16,
+        "buffer": 2,
+        "fields": [
+          {
+            "alignment": 1,
+            "argument_index": 2,
+            "name": "tag",
+            "offset": 0,
+            "size": 1,
+            "type": "char"
+          },
+          {
+            "alignment": 16,
+            "argument_index": 3,
+            "name": "weights",
+            "offset": 16,
+            "size": 16,
+            "type": "float4"
+          },
+          {
+            "alignment": 2,
+            "argument_index": 4,
+            "name": "bias",
+            "offset": 32,
+            "size": 2,
+            "type": "half"
+          },
+          {
+            "alignment": 4,
+            "argument_index": 5,
+            "name": "n",
+            "offset": 36,
+            "size": 4,
+            "type": "uint"
+          }
+        ],
+        "size": 48,
+        "type": "math_typesArgs"
+      }
+    }
+  ]
+}
