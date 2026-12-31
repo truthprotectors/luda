@@ -1,0 +1,6 @@
+# Frontend pin: generated ABI layouts do not depend on the host Clang ABI.
+libclang==18.1.1
+pytest==9.2.0
+# Existing luda/__init__.py imports MLX eagerly, even for the compiler CLI.
+mlx==0.32.5
+mlx-cpu==0.32.5; sys_platform == "linux" and platform_machine == "x86_64"

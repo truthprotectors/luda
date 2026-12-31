@@ -1,0 +1,52 @@
+{
+  "abi_version": 1,
+  "compiler": "ludacc",
+  "compiler_version": "0.0.1",
+  "kernels": [
+    {
+      "builtins": [
+        {
+          "cuda": "threadIdx",
+          "metal": "thread_position_in_threadgroup"
+        },
+        {
+          "cuda": "blockIdx",
+          "metal": "threadgroup_position_in_grid"
+        },
+        {
+          "cuda": "blockDim",
+          "metal": "threads_per_threadgroup"
+        }
+      ],
+      "dynamic_shared_alignment": null,
+      "entry": "warp_widths",
+      "pointers": [
+        {
+          "access": "read_write",
+          "alignment": 4,
+          "argument_index": 0,
+          "buffer": 0,
+          "name": "out",
+          "type": "uint"
+        }
+      ],
+      "required_simd_width": 32,
+      "scalar_buffer": {
+        "alignment": 4,
+        "buffer": 1,
+        "fields": [
+          {
+            "alignment": 4,
+            "argument_index": 1,
+            "name": "selector",
+            "offset": 0,
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 4,
+        "type": "warp_widthsArgs"
+      }
+    }
+  ]
+}
